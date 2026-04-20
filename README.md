@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Alpha-purple.svg" alt="Status" />
+  <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
+  <img src="https://img.shields.io/badge/Next.js-15-black.svg" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind-v4-38B2AC.svg" alt="Tailwind CSS" />
+  <br />
+  <br />
+  <h1>🔨 PromptForge</h1>
+  <p><b>The Notion + Figma of AI Prompts</b></p>
+  <p>Visually build, test, version, A/B test, and share powerful prompts with live previews across multiple LLMs.</p>
+  <br />
+  
+  [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FPromptForge%2Fpromptforge)
+  
+  <br />
+  <i>If you like PromptForge, please consider starring the repository! 🌟</i>
+</div>
 
-## Getting Started
+<hr />
 
-First, run the development server:
+## ✨ Features
 
+- 🎨 **Visual Node Canvas** — Drag and drop blocks to build complex prompt chains and variable injections.
+- ⚡ **Multi-Model Live Previews** — Test prompts against OpenAI, Anthropic, Gemini, and Local models simultaneously.
+- 🌳 **Versioning & A/B Testing** — Git-like version control with beautiful diffs and performance metrics.
+- 📦 **One-Click Export** — Export directly to LangChain, LlamaIndex, or Vercel AI SDK.
+- 💅 **Premium Aesthetic** — Buttery smooth interactions, dark mode first, and micro-animations.
+
+## 🚀 Quick Start
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/PromptForge/promptforge.git
+cd promptforge
 ```
 
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Set up environment variables
+Copy the `.env.example` to `.env.local` and add your API keys:
+```bash
+cp .env.example .env.local
+```
+
+### 4. Run the development server
+```bash
+npm run dev
+```
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Tech Stack (2026 Best Practices)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework:** Next.js 15+ (App Router, Server Components)
+- **Language:** TypeScript (Strict Mode)
+- **Styling:** Tailwind CSS v4 + shadcn/ui + Framer Motion
+- **State Management:** Zustand
+- **Database:** Drizzle ORM + PostgreSQL/LibSQL
+- **Deployment:** Vercel
 
-## Learn More
+## 🤝 Contributing
 
-To learn more about Next.js, take a look at the following resources:
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for more details.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
